@@ -1,0 +1,25 @@
+# Python & Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Dataset Files (BPJS Data)
+*.dta
+*.csv
+*.xlsx
+*.parquet
+*.zip
+*.tar.gz
+
+# Jupyter Notebook Checkpoints & Temp Files
+.ipynb_checkpoints/
+scratch/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
