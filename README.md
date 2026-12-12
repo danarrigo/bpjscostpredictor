@@ -44,8 +44,8 @@ The project utilizes BPJS Health sample datasets:
 1. **Clone the Repository**:
 
    ```bash
-   git clone https://github.com/your-username/bpjs-high-cost-patient-prediction.git
-   cd bpjs-high-cost-patient-prediction
+   git clone https://github.com/danarrigo/bpjscostpredictor.git
+   cd bpjscostpredictor
    ```
 
 2. **Create and Activate Virtual Environment**:
